@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+    <rect width="512" height="512" fill="#111"/>
+    <circle cx="106" cy="6" r="8" fill="#f59e0b"/><rect x="129" y="3" width="6" height="6" fill="#f59e0b" transform="rotate(45, 132, 6)"/><rect x="103" y="29" width="6" height="6" fill="#f59e0b" transform="rotate(135, 106, 32)"/><rect x="77" y="3.0000000000000036" width="6" height="6" fill="#f59e0b" transform="rotate(225, 80, 6.0000000000000036)"/><rect x="103" y="-23" width="6" height="6" fill="#f59e0b" transform="rotate(315, 106, -20)"/>
+    <text x="8" y="500" fill="#888" font-size="10">n20261206-a · rain night echo</text>
+  </svg>
