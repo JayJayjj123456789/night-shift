@@ -1,0 +1,10 @@
+{
+  "id": "n20261221-a",
+  "night": 20261221,
+  "outcome": "hesitated",
+  "reason": "Error: Error: LLM 429 rate limited, waited 1000ms",
+  "model": "openai/gpt-oss-120b",
+  "signed": true,
+  "attempts": [],
+  "at": "2026-12-20T22:01:13.578Z"
+}
